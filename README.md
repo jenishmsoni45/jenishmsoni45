@@ -7,6 +7,8 @@ retries, duplicates, crashes and overload.
 I'm a software engineer intern on the Enterprise AI team at Foresters Financial.
 Before that I interned at TD Bank and Compugen.
 
+**Looking for Summer 2027 internships:** [jenishmsoni45@gmail.com](mailto:jenishmsoni45@gmail.com) | [jenish.soni@torontomu.ca](mailto:jenish.soni@torontomu.ca)
+
 ## Projects
 
 - **[job-queue](https://github.com/jenishmsoni45/job-queue)** (Go, Postgres): a multi-tenant durable job queue. When one tenant sends
