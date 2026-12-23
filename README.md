@@ -7,6 +7,8 @@ retries, duplicates, crashes and overload.
 I'm a software engineer intern on the Enterprise AI team at Foresters Financial.
 Before that I interned at TD Bank and Compugen.
 
+**Looking for Summer 2027 internships:** [jenishmsoni45@gmail.com](mailto:jenishmsoni45@gmail.com) | [jenish.soni@torontomu.ca](mailto:jenish.soni@torontomu.ca)
+
 ## Projects
 
 - **[job-queue](https://github.com/jenishmsoni45/job-queue)** (Go, Postgres): a multi-tenant durable job queue. When one tenant sends
@@ -23,6 +25,10 @@ Before that I interned at TD Bank and Compugen.
   evaluation harness for coding agents, with 20 sandboxed bug-fix tasks, hidden-test grading and
   cheat detection. Checked with scripted agents whose true success rates are known: all 107
   cheating attempts were flagged, with no false flags in 360 honest ones.
+- **[Jira-Triage-Agent](https://github.com/jenishmsoni45/Jira-Triage-Agent)** (Java, Spring Boot, MCP):
+  an MCP server that triages issues and suggests likely duplicates. On 741 duplicates people
+  recorded in Apache Kafka's Jira, it shows the right issue in its top 10 for 43%, up from
+  8.5% with my first version. It runs on bundled sample issues, not a live Jira.
 
 ## Tools
 
