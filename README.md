@@ -36,4 +36,4 @@ Java, Python, Go, Rust, SQL · PostgreSQL, Kafka, Redis · Docker, Kubernetes, T
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jenishsoni/) · [jenishsoni.com](https://jenishsoni.com)
+[LinkedIn](https://www.linkedin.com/in/jenishsoni/) · [jenishsoni.com](https://jenishsoni.com) · [jenishmsoni45@gmail.com](mailto:jenishmsoni45@gmail.com) · [jenish.soni@torontomu.ca](mailto:jenish.soni@torontomu.ca)
